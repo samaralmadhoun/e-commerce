@@ -16,4 +16,4 @@ JavaScript
 HTML5
 Tailwind CSS
 
-live demo: golden-custard-a14e36.netlify.app
+live demo: techhub-55.netlify.app
